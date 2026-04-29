@@ -1,0 +1,960 @@
+{
+  "data": [
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10101",
+      "coa_name": "Cash",
+      "opening_balance": 0,
+      "debit": 14500000,
+      "credit": 10200000,
+      "ending_balance": 4300000
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10199",
+      "coa_name": "Cash Bank Transfer",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10201",
+      "coa_name": "Bank",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10301",
+      "coa_name": "Supplies",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10401",
+      "coa_name": "Raw Material Inventory",
+      "opening_balance": 0,
+      "debit": 5000000,
+      "credit": 2500000,
+      "ending_balance": 2500000
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10402",
+      "coa_name": "Indirect Material Inventory",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10403",
+      "coa_name": "Work in Process Inventory",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10404",
+      "coa_name": "Finished Goods Inventory",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10405",
+      "coa_name": "Inventory in Distribution",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10501",
+      "coa_name": "Notes Receivable",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10502",
+      "coa_name": "Accounts Receivable",
+      "opening_balance": 0,
+      "debit": 4500000,
+      "credit": 4500000,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10503",
+      "coa_name": "Accounts Receivable – Management",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10504",
+      "coa_name": "Accounts Receivable – Employee",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10599",
+      "coa_name": "Other Accounts Receivable",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10601",
+      "coa_name": "Purchase Down Payment",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10602",
+      "coa_name": "Expedition Down Payment",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10701",
+      "coa_name": "Income Tax Receivable",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10801",
+      "coa_name": "Marketable Securities",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10901",
+      "coa_name": "Prepaid Advertising",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10902",
+      "coa_name": "Prepaid Rent",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "coa_number": "10903",
+      "coa_name": "Prepaid Insurance",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Fixed Asset",
+      "coa_number": "11101",
+      "coa_name": "Land",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Fixed Asset",
+      "coa_number": "11201",
+      "coa_name": "Factory Building",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Accumulated Depreciation",
+      "coa_number": "11202",
+      "coa_name": "Accumulated Depreciation of Factory Building",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Fixed Asset",
+      "coa_number": "11301",
+      "coa_name": "Office Building",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Accumulated Depreciation",
+      "coa_number": "11302",
+      "coa_name": "Accumulated Depreciation of Office Building",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Fixed Asset",
+      "coa_number": "11401",
+      "coa_name": "Machine",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Accumulated Depreciation",
+      "coa_number": "11402",
+      "coa_name": "Accumulated Depreciation of Machine",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Fixed Asset",
+      "coa_number": "11501",
+      "coa_name": "Equipment",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Accumulated Depreciation",
+      "coa_number": "11502",
+      "coa_name": "Accumulated Depreciation of Equipment",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Fixed Asset",
+      "coa_number": "11601",
+      "coa_name": "Factory Vehicle",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Accumulated Depreciation",
+      "coa_number": "11602",
+      "coa_name": "Accumulated Depreciation of Factory Vehicle",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Fixed Asset",
+      "coa_number": "11701",
+      "coa_name": "Office Vehicle",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Accumulated Depreciation",
+      "coa_number": "11702",
+      "coa_name": "Accumulated Depreciation of Office Vehicle",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Fixed Asset",
+      "coa_number": "11801",
+      "coa_name": "Intangible Fixed Assets",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Asset",
+      "category": "Accumulated Depreciation",
+      "coa_number": "11802",
+      "coa_name": "Accumulated Amortization of Intangible Fixed Assets",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Current Liability",
+      "coa_number": "20101",
+      "coa_name": "Notes Payable",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Current Liability",
+      "coa_number": "20201",
+      "coa_name": "Accounts Payable",
+      "opening_balance": 0,
+      "debit": 3000000,
+      "credit": 5000000,
+      "ending_balance": 2000000
+    },
+    {
+      "type": "Liability",
+      "category": "Current Liability",
+      "coa_number": "20301",
+      "coa_name": "Sales Down Payment",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Current Liability",
+      "coa_number": "20401",
+      "coa_name": "Income Tax Payable",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Current Liability",
+      "coa_number": "20501",
+      "coa_name": "Accounts Payable – Expedition",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Current Liability",
+      "coa_number": "20502",
+      "coa_name": "Salary Payable",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Current Liability",
+      "coa_number": "20602",
+      "coa_name": "Interest Payable",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Current Liability",
+      "coa_number": "20701",
+      "coa_name": "Other Current Payables",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Current Liability",
+      "coa_number": "21101",
+      "coa_name": "Bank Payable",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Long-Term Liability",
+      "coa_number": "21201",
+      "coa_name": "Mortgage Payable",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Long-Term Liability",
+      "coa_number": "21301",
+      "coa_name": "Bonds Payable",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Liability",
+      "category": "Long-Term Liability",
+      "coa_number": "21401",
+      "coa_name": "Other Long-Term Payables",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Equity",
+      "category": "Equity",
+      "coa_number": "30101",
+      "coa_name": "Stock Capital",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Equity",
+      "category": "Equity",
+      "coa_number": "30102",
+      "coa_name": "Dividend",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Equity",
+      "category": "Equity",
+      "coa_number": "30103",
+      "coa_name": "Retained Earnings",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Equity",
+      "category": "Equity",
+      "coa_number": "30111",
+      "coa_name": "Net Income for the Month",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Equity",
+      "category": "Equity",
+      "coa_number": "30112",
+      "coa_name": "Net Income for the Year",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Income",
+      "category": "Operating Income",
+      "coa_number": "40101",
+      "coa_name": "Sales",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 14500000,
+      "ending_balance": 14500000
+    },
+    {
+      "type": "Income",
+      "category": "Operating Income",
+      "coa_number": "40102",
+      "coa_name": "Sales Return",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Income",
+      "category": "Operating Income",
+      "coa_number": "40103",
+      "coa_name": "Sales Discount",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Income",
+      "category": "Non-Operating Income",
+      "coa_number": "41101",
+      "coa_name": "Interest Income",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Income",
+      "category": "Non-Operating Income",
+      "coa_number": "41102",
+      "coa_name": "Exchange Rate Gain/Loss",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Income",
+      "category": "Non-Operating Income",
+      "coa_number": "41199",
+      "coa_name": "Other Income",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Cost of Sales",
+      "coa_number": "50101",
+      "coa_name": "Cost of Sales",
+      "opening_balance": 0,
+      "debit": 2500000,
+      "credit": 0,
+      "ending_balance": 2500000
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50111",
+      "coa_name": "Delivery Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50112",
+      "coa_name": "Inventory Difference Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50113",
+      "coa_name": "Salary Expense",
+      "opening_balance": 0,
+      "debit": 6000000,
+      "credit": 0,
+      "ending_balance": 6000000
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50114",
+      "coa_name": "Office Electricity Expense",
+      "opening_balance": 0,
+      "debit": 1200000,
+      "credit": 0,
+      "ending_balance": 1200000
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50115",
+      "coa_name": "Office Water Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50116",
+      "coa_name": "Office Catering Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50117",
+      "coa_name": "Office Maintenance Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50118",
+      "coa_name": "Office Building Depreciation Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50119",
+      "coa_name": "Equipment Depreciation Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50120",
+      "coa_name": "Office Vehicle Depreciation Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50121",
+      "coa_name": "Amortization Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50122",
+      "coa_name": "Supplies Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50123",
+      "coa_name": "Rent Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50124",
+      "coa_name": "Insurance Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50125",
+      "coa_name": "Telephone Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50126",
+      "coa_name": "Internet Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50127",
+      "coa_name": "Consultant Service Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50128",
+      "coa_name": "Bank Administration Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50129",
+      "coa_name": "Interest Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50130",
+      "coa_name": "Tax Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50131",
+      "coa_name": "Other Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50132",
+      "coa_name": "Accommodation Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Operating Expense",
+      "coa_number": "50133",
+      "coa_name": "Office Gasoline Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Non-Operating Expense",
+      "coa_number": "50201",
+      "coa_name": "Entertainment Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Non-Operating Expense",
+      "coa_number": "50202",
+      "coa_name": "Advertising Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Non-Operating Expense",
+      "coa_number": "50203",
+      "coa_name": "Sales Commission Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Factory Overhead Cost",
+      "coa_number": "50301",
+      "coa_name": "Factory Labor Wage Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Factory Overhead Cost",
+      "coa_number": "50302",
+      "coa_name": "Factory Gasoline Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Factory Overhead Cost",
+      "coa_number": "50303",
+      "coa_name": "Factory Electricity Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Factory Overhead Cost",
+      "coa_number": "50304",
+      "coa_name": "Factory Water Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Factory Overhead Cost",
+      "coa_number": "50305",
+      "coa_name": "Factory Catering Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Factory Overhead Cost",
+      "coa_number": "50306",
+      "coa_name": "Factory Maintenance Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Factory Overhead Cost",
+      "coa_number": "50307",
+      "coa_name": "Factory Building Depreciation Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Factory Overhead Cost",
+      "coa_number": "50308",
+      "coa_name": "Factory Machine Depreciation Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    },
+    {
+      "type": "Expense",
+      "category": "Factory Overhead Cost",
+      "coa_number": "50309",
+      "coa_name": "Factory Vehicle Depreciation Expense",
+      "opening_balance": 0,
+      "debit": 0,
+      "credit": 0,
+      "ending_balance": 0
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "page_size": 10,
+    "page_count": 1,
+    "total_document": 95
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "data": {
+    "asset": [
+      {
+        "coa_number": "10101",
+        "coa_name": "Cash",
+        "balance": 4300000
+      },
+      {
+        "coa_number": "10199",
+        "coa_name": "Cash Bank Transfer",
+        "balance": 0
+      },
+      {
+        "coa_number": "10201",
+        "coa_name": "Bank",
+        "balance": 0
+      },
+      {
+        "coa_number": "10301",
+        "coa_name": "Supplies",
+        "balance": 0
+      },
+      {
+        "coa_number": "10401",
+        "coa_name": "Raw Material Inventory",
+        "balance": 2500000
+      },
+      {
+        "coa_number": "10402",
+        "coa_name": "Indirect Material Inventory",
+        "balance": 0
+      },
+      {
+        "coa_number": "10403",
+        "coa_name": "Work in Process Inventory",
+        "balance": 0
+      },
+      {
+        "coa_number": "10404",
+        "coa_name": "Finished Goods Inventory",
+        "balance": 0
+      },
+      {
+        "coa_number": "10405",
+        "coa_name": "Inventory in Distribution",
+        "balance": 0
+      },
+      {
+        "coa_number": "10501",
+        "coa_name": "Notes Receivable",
+        "balance": 0
+      },
+      {
+        "coa_number": "10502",
+        "coa_name": "Accounts Receivable",
+        "balance": 0
+      },
+      {
+        "coa_number": "10503",
+        "coa_name": "Accounts Receivable – Management",
+        "balance": 0
+      },
+      {
+        "coa_number": "10504",
+        "coa_name": "Accounts Receivable – Employee",
+        "balance": 0
+      },
+      {
+        "coa_number": "10599",
+        "coa_name": "Other Accounts Receivable",
+        "balance": 0
+      },
+      {
+        "coa_number": "10601",
+        "coa_name": "Purchase Down Payment",
+        "balance": 0
+      },
+      {
+        "coa_number": "10602",
+        "coa_name": "Expedition Down Payment",
+        "balance": 0
+      },
+      {
+        "coa_number": "10701",
+        "coa_name": "Income Tax Receivable",
+        "balance": 0
+      },
+      {
+        "coa_number": "10801",
+        "coa_name": "Marketable Securities",
+        "balance": 0
+      },
+      {
+        "coa_number": "10901",
+        "coa_name": "Prepaid Advertising",
+        "balance": 0
+      },
+      {
+        "coa_number": "10902",
+        "coa_name": "Prepaid Rent",
+        "balance": 0
+      },
+      {
+        "coa_number": "10903",
+        "coa_name": "Prepaid Insurance",
+        "balance": 0
+      },
+      {
+        "coa_number": "11101",
+        "coa_name": "Land",
+        "balance": 0
+      },
+      {
+        "coa_number": "11201",
+        "coa_name": "Factory Building",
+        "balance": 0
+      },
+      {
+        "coa_number": "11202",
+        "coa_name": "Accumulated Depreciation of Factory Building",
+        "balance": 0
+      },
+      {
+        "coa_number": "11301",
+        "coa_name": "Office Building",
+        "balance": 0
+      },
+      {
+        "coa_number": "11302",
+        "coa_name": "Accumulated Depreciation of Office Building",
+        "balance": 0
+      },
+      {
+        "coa_number": "11401",
+        "coa_name": "Machine",
+        "balance": 0
+      },
+      {
+        "coa_number": "11402",
+        "coa_name": "Accumulated Depreciation of Machine",
+        "balance": 0
+      },
+      {
+        "coa_number": "11501",
+        "coa_name": "Equipment",
+        "balance": 0
+      },
+      {
+        "coa_number": "11502",
+        "coa_name": "Accumulated Depreciation of Equipment",
+        "balance": 0
+      },
+      {
+        "coa_number": "11601",
+        "coa_name": "Factory Vehicle",
+        "balance": 0
+      },
+      {
+        "coa_number": "11602",
+        "coa_name": "Accumulated Depreciation of Factory Vehicle",
+        "balance": 0
+      },
+      {
+        "coa_number": "11701",
+        "coa_name": "Office Vehicle",
+        "balance": 0
+      },
+      {
+        "coa_number": "11702",
+        "coa_name": "Accumulated Depreciation of Office Vehicle",
+        "balance": 0
+      },
+      {
+        "coa_number": "11801",
+        "coa_name": "Intangible Fixed Assets",
+        "balance": 0
+      },
+      {
+        "coa_number": "11802",
+        "coa_name": "Accumulated Amortization of Intangible Fixed Assets",
+        "balance": 0
+      }
+    ],
+    "liability": [
+      {
+        "coa_number": "20101",
+        "coa_name": "Notes Payable",
+        "balance": 0
+      },
+      {
+        "coa_number": "20201",
+        "coa_name": "Accounts Payable",
+        "balance": 2000000
+      },
+      {
+        "coa_number": "20301",
+        "coa_name": "Sales Down Payment",
+        "balance": 0
+      },
+      {
+        "coa_number": "20401",
+        "coa_name": "Income Tax Payable",
+        "balance": 0
+      },
+      {
+        "coa_number": "20501",
+        "coa_name": "Accounts Payable – Expedition",
+        "balance": 0
+      },
+      {
+        "coa_number": "20502",
+        "coa_name": "Salary Payable",
+        "balance": 0
+      },
+      {
+        "coa_number": "20602",
+        "coa_name": "Interest Payable",
+        "balance": 0
+      },
+      {
+        "coa_number": "20701",
+        "coa_name": "Other Current Payables",
+        "balance": 0
+      },
+      {
+        "coa_number": "21101",
+        "coa_name": "Bank Payable",
+        "balance": 0
+      },
+      {
+        "coa_number": "21201",
+        "coa_name": "Mortgage Payable",
+        "balance": 0
+      },
+      {
+        "coa_number": "21301",
+        "coa_name": "Bonds Payable",
+        "balance": 0
+      },
+      {
+        "coa_number": "21401",
+        "coa_name": "Other Long-Term Payables",
+        "balance": 0
+      }
+    ],
+    "equity": [
+      {
+        "coa_number": "30101",
+        "coa_name": "Stock Capital",
+        "balance": 0
+      },
+      {
+        "coa_number": "30102",
+        "coa_name": "Dividend",
+        "balance": 0
+      },
+      {
+        "coa_number": "30103",
+        "coa_name": "Retained Earnings",
+        "balance": 4800000
+      },
+      {
+        "coa_number": "30111",
+        "coa_name": "Net Income for the Month",
+        "balance": 0
+      },
+      {
+        "coa_number": "30112",
+        "coa_name": "Net Income for the Year",
+        "balance": 0
+      }
+    ]
+  },
+  "pagination": {
+    "page": 1,
+    "page_size": 10,
+    "page_count": 1,
+    "total_document": 95
+  }
+}

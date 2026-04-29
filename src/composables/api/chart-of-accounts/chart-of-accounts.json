@@ -1,0 +1,70 @@
+{
+  "data": [
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "number": "10101",
+      "name": "Cash"
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "number": "10199",
+      "name": "Cash Bank Transfer"
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "number": "10201",
+      "name": "Bank"
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "number": "10301",
+      "name": "Supplies"
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "number": "10401",
+      "name": "Raw Material Inventory"
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "number": "10402",
+      "name": "Indirect Material Inventory"
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "number": "10403",
+      "name": "Work in Process Inventory"
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "number": "10404",
+      "name": "Finished Goods Inventory"
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "number": "10405",
+      "name": "Inventory in Distribution"
+    },
+    {
+      "type": "Asset",
+      "category": "Current Asset",
+      "number": "10501",
+      "name": "Notes Receivable"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "page_size": 10,
+    "page_count": 1,
+    "total_document": 95
+  }
+}

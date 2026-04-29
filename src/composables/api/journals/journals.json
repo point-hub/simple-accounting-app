@@ -1,0 +1,110 @@
+{
+  "data": [
+    {
+      "date": "2026-01-02 09:00:00",
+      "form_number": "CASH/202601/0001",
+      "coa_number": "10101",
+      "coa_name": "Cash",
+      "subledger": "",
+      "description": "Sales cash",
+      "debit": 5000000.00,
+      "credit": 0.00
+    },
+    {
+      "date": "2026-01-02 09:00:00",
+      "form_number": "CASH/202601/0001",
+      "coa_number": "40101",
+      "coa_name": "Sales",
+      "subledger": "",
+      "description": "Sales cash",
+      "debit": 0.00,
+      "credit": 5000000.00
+    },
+    {
+      "date": "2026-01-03 10:00:00",
+      "form_number": "P/INVOICE/202601/0001",
+      "coa_number": "10401",
+      "coa_name": "Raw Material Inventory",
+      "subledger": "",
+      "description": "Purchase raw material",
+      "debit": 3000000.00,
+      "credit": 0.00
+    },
+    {
+      "date": "2026-01-03 10:00:00",
+      "form_number": "P/INVOICE/202601/0001",
+      "coa_number": "20201",
+      "coa_name": "Accounts Payable",
+      "subledger": "Supplier A",
+      "description": "Purchase raw material",
+      "debit": 0.00,
+      "credit": 3000000.00
+    },
+    {
+      "date": "2026-01-04 11:00:00",
+      "form_number": "BANK/202601/0001",
+      "coa_number": "20201",
+      "coa_name": "Accounts Payable",
+      "subledger": "Supplier A",
+      "description": "Payment to supplier",
+      "debit": 3000000.00,
+      "credit": 0.00
+    },
+    {
+      "date": "2026-01-04 11:00:00",
+      "form_number": "BANK/202601/0001",
+      "coa_number": "10201",
+      "coa_name": "Bank",
+      "subledger": "",
+      "description": "Payment to supplier",
+      "debit": 0.00,
+      "credit": 3000000.00
+    },
+    {
+      "date": "2026-01-06 09:30:00",
+      "form_number": "INVOICE/202601/0001",
+      "coa_number": "10502",
+      "coa_name": "Accounts Receivable",
+      "subledger": "Customer A",
+      "description": "Sales Invoice",
+      "debit": 4500000.00,
+      "credit": 0.00
+    },
+    {
+      "date": "2026-01-06 09:30:00",
+      "form_number": "INVOICE/202601/0001",
+      "coa_number": "40101",
+      "coa_name": "Sales",
+      "subledger": "",
+      "description": "Sales Invoice",
+      "debit": 0.00,
+      "credit": 4500000.00
+    },
+    {
+      "date": "2026-01-06 09:30:00",
+      "form_number": "INVOICE/202601/0001",
+      "coa_number": "50101",
+      "coa_name": "Cost of Sales",
+      "subledger": "",
+      "description": "Sales Invoice",
+      "debit": 2500000.00,
+      "credit": 0.00
+    },
+    {
+      "date": "2026-01-06 09:30:00",
+      "form_number": "INVOICE/202601/0001",
+      "coa_number": "10404",
+      "coa_name": "Finished Goods Inventory",
+      "subledger": "",
+      "description": "Sales Invoice",
+      "debit": 0.00,
+      "credit": 2500000.00
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "page_size": 10,
+    "page_count": 1,
+    "total_document": 18
+  }
+}

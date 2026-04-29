@@ -1,0 +1,38 @@
+{
+  "data": [
+    {
+      "_id": "01",
+      "date": "2026-01-03 10:00:00",
+      "form_number": "P/INVOICE/202601/0001",
+      "coa_number": "20201",
+      "coa_name": "Account Payable",
+      "subledger": "Supplier A",
+      "description": "Purchase raw material",
+      "debit": 0,
+      "credit": 3000000,
+      "balance": 3000000,
+      "created_at": "2026-01-01",
+      "created_by_id": ""
+    },
+    {
+      "_id": "01",
+      "date": "2026-01-04 11:00:00",
+      "form_number": "BANK/202601/0001",
+      "coa_number": "20201",
+      "coa_name": "Account Payable",
+      "subledger": "Supplier A",
+      "description": "Payment to supplier",
+      "debit": 3000000,
+      "credit": 0,
+      "balance": 0,
+      "created_at": "2026-01-01",
+      "created_by_id": ""
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "page_size": 10,
+    "page_count": 1,
+    "total_document": 95
+  }
+}

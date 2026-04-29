@@ -1,0 +1,319 @@
+{
+  "data": {
+    "operating_incomes": [
+      {
+        "type": "Income",
+        "category": "Operating Income",
+        "coa_number": "40101",
+        "coa_name": "Sales",
+        "balance": 14500000
+      },
+      {
+        "type": "Income",
+        "category": "Operating Income",
+        "coa_number": "40102",
+        "coa_name": "Sales Return",
+        "balance": 0
+      },
+      {
+        "type": "Income",
+        "category": "Operating Income",
+        "coa_number": "40103",
+        "coa_name": "Sales Discount",
+        "balance": 0
+      }
+    ],
+    "non_operating_incomes": [
+      {
+        "type": "Income",
+        "category": "Non-Operating Income",
+        "coa_number": "41101",
+        "coa_name": "Interest Income",
+        "balance": 0
+      },
+      {
+        "type": "Income",
+        "category": "Non-Operating Income",
+        "coa_number": "41102",
+        "coa_name": "Exchange Rate Gain/Loss",
+        "balance": 0
+      },
+      {
+        "type": "Income",
+        "category": "Non-Operating Income",
+        "coa_number": "41199",
+        "coa_name": "Other Income",
+        "balance": 0
+      }
+    ],
+    "cost_of_sales": [
+      {
+        "type": "Expense",
+        "category": "Cost of Sales",
+        "coa_number": "50101",
+        "coa_name": "Cost of Sales",
+        "balance": 2500000
+      }
+    ],
+    "operating_expenses": [
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50111",
+        "coa_name": "Delivery Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50112",
+        "coa_name": "Inventory Difference Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50113",
+        "coa_name": "Salary Expense",
+        "balance": 6000000
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50114",
+        "coa_name": "Office Electricity Expense",
+        "balance": 1200000
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50115",
+        "coa_name": "Office Water Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50116",
+        "coa_name": "Office Catering Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50117",
+        "coa_name": "Office Maintenance Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50118",
+        "coa_name": "Office Building Depreciation Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50119",
+        "coa_name": "Equipment Depreciation Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50120",
+        "coa_name": "Office Vehicle Depreciation Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50121",
+        "coa_name": "Amortization Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50122",
+        "coa_name": "Supplies Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50123",
+        "coa_name": "Rent Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50124",
+        "coa_name": "Insurance Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50125",
+        "coa_name": "Telephone Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50126",
+        "coa_name": "Internet Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50127",
+        "coa_name": "Consultant Service Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50128",
+        "coa_name": "Bank Administration Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50129",
+        "coa_name": "Interest Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50130",
+        "coa_name": "Tax Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50131",
+        "coa_name": "Other Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50132",
+        "coa_name": "Accommodation Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Operating Expense",
+        "coa_number": "50133",
+        "coa_name": "Office Gasoline Expense",
+        "balance": 0
+      }
+    ],
+    "non_operating_expenses": [
+      {
+        "type": "Expense",
+        "category": "Non-Operating Expense",
+        "coa_number": "50201",
+        "coa_name": "Entertainment Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Non-Operating Expense",
+        "coa_number": "50202",
+        "coa_name": "Advertising Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Non-Operating Expense",
+        "coa_number": "50203",
+        "coa_name": "Sales Commission Expense",
+        "balance": 0
+      }
+    ],
+    "factory_overhead_costs": [
+      {
+        "type": "Expense",
+        "category": "Factory Overhead Cost",
+        "coa_number": "50301",
+        "coa_name": "Factory Labor Wage Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Factory Overhead Cost",
+        "coa_number": "50302",
+        "coa_name": "Factory Gasoline Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Factory Overhead Cost",
+        "coa_number": "50303",
+        "coa_name": "Factory Electricity Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Factory Overhead Cost",
+        "coa_number": "50304",
+        "coa_name": "Factory Water Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Factory Overhead Cost",
+        "coa_number": "50305",
+        "coa_name": "Factory Catering Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Factory Overhead Cost",
+        "coa_number": "50306",
+        "coa_name": "Factory Maintenance Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Factory Overhead Cost",
+        "coa_number": "50307",
+        "coa_name": "Factory Building Depreciation Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Factory Overhead Cost",
+        "coa_number": "50308",
+        "coa_name": "Factory Machine Depreciation Expense",
+        "balance": 0
+      },
+      {
+        "type": "Expense",
+        "category": "Factory Overhead Cost",
+        "coa_number": "50309",
+        "coa_name": "Factory Vehicle Depreciation Expense",
+        "balance": 0
+      }
+    ],
+    "total_operating_income": 14500000,
+    "total_cost_of_sales": 2500000,
+    "total_factory_overhead_cost": 0,
+    "gross_profit": 12000000,
+    "total_operating_expense": 7200000,
+    "operating_profit": 4800000,
+    "total_non_operating_income": 0,
+    "total_non_operating_expense": 0,
+    "net_profit": 4800000
+  }
+}
